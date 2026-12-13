@@ -33,4 +33,6 @@ The full product brief is in [CLAUDE.md](CLAUDE.md).
 | [CLAUDE.md](CLAUDE.md) | Full product brief and working rules |
 | [_nav/tree.js](_nav/tree.js) | Page tree for the repo navigator |
 | [_nav/nav.js](_nav/nav.js), [_nav/nav.css](_nav/nav.css) | Navigator script and styles |
-| [research/screens/](research/screens/) | Screens collected during research (empty for now) |
+| [research/notes/03-competitors.md](research/notes/03-competitors.md) | Competitor analysis: hard, soft and aspirational |
+| [research/notes/04-matrix.md](research/notes/04-matrix.md) | Comparison matrix of 5 competitors, with sources |
+| [research/screens/](research/screens/) | Screenshots of competitors' public pages |
