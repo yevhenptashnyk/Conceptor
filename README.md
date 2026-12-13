@@ -33,6 +33,10 @@ The full product brief is in [CLAUDE.md](CLAUDE.md).
 | [CLAUDE.md](CLAUDE.md) | Full product brief and working rules |
 | [_nav/tree.js](_nav/tree.js) | Page tree for the repo navigator |
 | [_nav/nav.js](_nav/nav.js), [_nav/nav.css](_nav/nav.css) | Navigator script and styles |
+| [research/research.md](research/research.md) | Research summary: competitors, benchmark, patterns, hypotheses |
+| [research/research.html](research/research.html) ([live](https://yevhenptashnyk.github.io/Conceptor/research/research.html)) | The same research summary as a one-page dark HTML, with screenshots |
 | [research/notes/03-competitors.md](research/notes/03-competitors.md) | Competitor analysis: hard, soft and aspirational |
 | [research/notes/04-matrix.md](research/notes/04-matrix.md) | Comparison matrix of 5 competitors, with sources |
+| [research/notes/05-benchmark.md](research/notes/05-benchmark.md) | Benchmark of the weakest dimension: getting to a combination |
+| [research/notes/06-patterns.md](research/notes/06-patterns.md) | Five UX patterns for the key task, and which one fits |
 | [research/screens/](research/screens/) | Screenshots of competitors' public pages |

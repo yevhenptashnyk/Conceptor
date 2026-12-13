@@ -2,6 +2,7 @@
 
 > Робочий бриф продукту. Джерело правди для всіх рішень щодо продукту, дизайну та коду.
 **Repo:** https://github.com/yevhenptashnyk/Conceptor · **Site:** https://yevhenptashnyk.github.io/Conceptor/
+**Ресерч:** висновки ресерчу — у `research/research.md`.
 
 > Позначка **[припущення]** — рішення, прийняте за замовчуванням; його можна переглянути.
 

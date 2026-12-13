@@ -11,5 +11,8 @@
  *   { branch: 'Title', items: [ ...pages ] }
  */
 window.NAV_TREE = [
-  { page: 'Home', path: 'index.html' }
+  { page: 'Home', path: 'index.html' },
+  { branch: 'Ресерч', items: [
+    { page: 'Research', path: 'research/research.html' }
+  ] }
 ];
